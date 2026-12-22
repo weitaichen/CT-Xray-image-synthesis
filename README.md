@@ -1,7 +1,7 @@
 # CT-Xray-image-synthesis
 
 <p align="center">
-  <a href="media/intro.mp4"><img src="media/intro.webp" width="840" alt="CT slices stack into a body, a plane cuts through it, and the slices average into an X-ray-like image"></a><br>
+  <a href="https://cdn.jsdelivr.net/gh/weitaichen/CT-Xray-image-synthesis@master/media/intro.mp4"><img src="media/intro.webp" width="840" alt="CT slices stack into a body, a plane cuts through it, and the slices average into an X-ray-like image"></a><br>
   <sub>Made from the 253 slices in <code>Fig/</code>, with the same rotate, sample and average steps as <code>main.cpp</code>. Click for the full video.</sub>
 </p>
 Extract 2D image from CT data and synthesize X-ray like image using OpenCV3.0 library on Visual studio 2012 platform. This program provide two functions: 1. Extract a 2D slice image from 3D CT data in any indicated angle and position. 2. Synthesize a 2D X-Ray-like image from 3D CT data by integrating all 2D slicing image in same angle but different postion.
